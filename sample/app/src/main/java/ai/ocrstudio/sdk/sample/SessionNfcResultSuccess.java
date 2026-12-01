@@ -1,0 +1,17 @@
+/*
+  Copyright (c) 2024-2026, OCR Studio
+  All rights reserved.
+*/
+
+package ai.ocrstudio.sdk.sample;
+
+/**
+ * Successful NFC-verification data
+ */
+public class SessionNfcResultSuccess implements SessionNfcResult{
+    public final String rfidCheck;
+
+    public SessionNfcResultSuccess(String rfidCheck){
+        this.rfidCheck = rfidCheck;
+    }
+}
